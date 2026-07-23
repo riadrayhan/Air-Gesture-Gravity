@@ -1,0 +1,8 @@
+# Pinned, verified-working set (Python 3.10 - 3.12)
+opencv-python==4.10.0.84
+mediapipe==0.10.14        # needs numpy<2
+numpy==1.26.4
+pyautogui>=0.9.54,<1      # optional: OS scrolling when no app is open
+selenium==4.45.0          # embedded webview: real sites inside the virtual screen
+SpeechRecognition==3.17.0 # YouTube mic button: voice search
+PyAudio==0.2.14           # microphone input for SpeechRecognition
